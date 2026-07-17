@@ -1,0 +1,8 @@
+{
+  "appId": "com.interview.profiling",
+  "appName": "Interview Profiling",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "always"
+  }
+}
